@@ -4916,6 +4916,38 @@
         }
       }
     },
+    "settings.support.noMail.message" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mail isn't set up on this phone. Write to us at %@."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El correo no está configurado en este teléfono. Escríbenos a %@."
+          }
+        }
+      }
+    },
+    "settings.support.copyAddress" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Address"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar dirección"
+          }
+        }
+      }
+    },
     "settings.exitHint" : {
       "extractionState" : "manual",
       "localizations" : {

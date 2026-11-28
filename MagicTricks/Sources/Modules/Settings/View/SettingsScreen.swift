@@ -23,6 +23,8 @@ struct SettingsScreen: View {
     @EnvironmentObject private var flow: AppFlowCoordinator
     @State private var storeAlert: StoreAlert?
     @State private var isRestartOnboardingConfirmPresented = false
+    @State private var isSupportAddressPresented = false
+    @Environment(\.openURL) private var openURL
     @AppStorage(AppBuildEnvironment.skipOnboardingPaywallKey) private var skipsOnboardingPaywall = false
     @AppStorage(HapticsUnavailableNotice.testerHiddenKey) private var isHapticsNoticeHidden = false
 
@@ -51,6 +53,14 @@ struct SettingsScreen: View {
         .navigationTitle(String(localized: "settings.title"))
         .navigationBarTitleDisplayMode(.inline)
         .storeErrorAlert($storeAlert)
+        .alert(String(localized: "settings.contactSupport"), isPresented: $isSupportAddressPresented) {
+            Button(String(localized: "settings.support.copyAddress")) {
+                UIPasteboard.general.string = AppConfig.supportEmail
+            }
+            Button(String(localized: "common.close"), role: .cancel) {}
+        } message: {
+            Text(String.localizedStringWithFormat(String(localized: "settings.support.noMail.message"), AppConfig.supportEmail))
+        }
         .alert(
             String(localized: restartOnboardingKey("title")),
             isPresented: $isRestartOnboardingConfirmPresented
@@ -261,13 +271,19 @@ private extension SettingsScreen {
                 if let supportURL = AppConfig.supportMailURL(subject: String(localized: "settings.support.emailSubject")) {
                     SettingsDivider()
 
-                    Link(destination: supportURL) {
+                    Button {
+                        // Without a mail account iOS cannot open the link, so the address is shown instead.
+                        openURL(supportURL) { accepted in
+                            if !accepted { isSupportAddressPresented = true }
+                        }
+                    } label: {
                         SettingsActionRow(
                             icon: "envelope",
                             title: String(localized: "settings.contactSupport"),
                             showsChevron: true
                         )
                     }
+                    .buttonStyle(.plain)
                 }
 
                 SettingsDivider()
