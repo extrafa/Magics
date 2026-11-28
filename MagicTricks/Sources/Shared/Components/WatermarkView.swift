@@ -23,7 +23,7 @@ struct WatermarkView: View {
                         Image(systemName: "sparkles")
                             .font(.system(size: isFloating ? 14 : 11, weight: .semibold))
                             .accessibilityHidden(true)
-                        // "Free Trial" names the free tier, there is no trial period; kept on purpose (monetisation decision).
+                        // The badge names the free tier; there is no trial period.
                         Text(String(localized: "watermark.freeTrialBadge"))
                             .font(.system(size: 13, weight: .semibold, design: .rounded))
                     }
