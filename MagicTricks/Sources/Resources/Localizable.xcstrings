@@ -2436,13 +2436,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Look away. Ask the spectator to tap any card."
+            "value" : "Look away. Ask the spectator to tap any card. They can tap \"Shuffle\" or shake the phone first to mix the cards."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mira hacia otro lado y pídele a la persona que toque cualquier carta."
+            "value" : "Mira hacia otro lado y pídele a la persona que toque cualquier carta. Antes puede tocar \"Mezclar\" o sacudir el teléfono para mezclar las cartas."
           }
         }
       }
@@ -2691,13 +2691,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ask the spectator to read all 10 cities out loud. They can tap \"Shuffle\" first to change the order."
+            "value" : "Ask the spectator to read all 10 cities out loud. They can tap \"Shuffle\" or shake the phone first to change the order."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pídele a la persona que lea las 10 ciudades en voz alta. Antes puede tocar \"Mezclar\" para cambiar el orden."
+            "value" : "Pídele a la persona que lea las 10 ciudades en voz alta. Antes puede tocar \"Mezclar\" o sacudir el teléfono para cambiar el orden."
           }
         }
       }

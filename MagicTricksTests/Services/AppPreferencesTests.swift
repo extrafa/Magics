@@ -282,6 +282,20 @@ final class InfoSheetTextsTests: XCTestCase {
         XCTAssertEqual(spanish, "Mezclar")
     }
 
+    func test_theShuffleSteps_nameTheShuffleButtonAndTheShake() throws {
+        for (language, shakeWord) in [("en", "shake"), ("es", "sacudir")] {
+            let bundle = try bundle(language)
+            func text(_ key: String) -> String { bundle.localizedString(forKey: key, value: "MISSING", table: nil) }
+            let shuffleButton = "\"\(text("common.shuffle"))\""
+
+            for key in ["instruction.geo.step4.description", "instruction.color.step4.description"] {
+                let step = text(key)
+                XCTAssertTrue(step.contains(shuffleButton), "\(language): \(key) does not name the Shuffle button")
+                XCTAssertTrue(step.contains(shakeWord), "\(language): \(key) does not mention the shake")
+            }
+        }
+    }
+
     func test_theNotDetectedText_keepsTheNumberOfSecondsItWaited() throws {
         for language in ["en", "es"] {
             let text = try bundle(language).localizedString(forKey: "settings.info.faceDownMissed.message", value: nil, table: nil)
