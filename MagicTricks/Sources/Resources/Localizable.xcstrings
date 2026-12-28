@@ -2844,13 +2844,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open \"Magic Gallery\" and tap \"Perform\". A dark screen opens. Put the phone in your pocket. To leave this screen later, press and hold its top-left corner. The standard set already has photos of the numbers 1 to 10. Don't take other photos with this phone in the 10 minutes before the reveal: the saved photo is dated 10 minutes earlier, so a newer photo would show up as the last one."
+            "value" : "The standard set already has photos of the numbers 1 to 10. Don't take other photos with this phone in the 10 minutes before the reveal: the saved photo is dated 10 minutes earlier, so a newer photo would show up as the last one."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre \"Galería Mágica\" y toca \"Realizar\". Se abre una pantalla oscura. Guarda el teléfono en tu bolsillo. Para salir de esta pantalla después, mantén pulsada su esquina superior izquierda. El set estándar ya tiene fotos de los números del 1 al 10. No tomes otras fotos con este teléfono en los 10 minutos previos a la revelación: la foto guardada lleva una fecha 10 minutos anterior, así que una foto más reciente aparecería como la última."
+            "value" : "El set estándar ya tiene fotos de los números del 1 al 10. No tomes otras fotos con este teléfono en los 10 minutos previos a la revelación: la foto guardada lleva una fecha 10 minutos anterior, así que una foto más reciente aparecería como la última."
           }
         }
       }
@@ -2878,6 +2878,40 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
+            "value" : "Open \"Magic Gallery\" and tap \"Perform\". A dark screen opens. Put the phone in your pocket. To leave this screen later, press and hold its top-left corner."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre \"Galería Mágica\" y toca \"Realizar\". Se abre una pantalla oscura. Guarda el teléfono en tu bolsillo. Para salir de esta pantalla después, mantén pulsada su esquina superior izquierda."
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step2.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start Perform"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicia Realizar"
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step3.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "Say: \"Pick any number from 1 to 10. Don't think too long. Just say it.\""
           }
         },
@@ -2889,7 +2923,7 @@
         }
       }
     },
-    "instruction.magicGallery.step2.title" : {
+    "instruction.magicGallery.step3.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2906,41 +2940,109 @@
         }
       }
     },
-    "instruction.magicGallery.step3.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The spectator says a number. Remember it. Say: \"Do you believe in intuition? Sometimes we pick something without knowing why.\" While you talk, tap the screen of the phone in your pocket. For example, if they said 7, tap 7 times. Each tap gives a light vibration. After a pause of about a second, the photo saves to your gallery and the phone gives a success vibration. A different, error vibration means it did not save, for example because there is no photo for that number. If you tap more than 10 times, the count starts over."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La persona dice un número. Recuérdalo. Di: \"¿Crees en la intuición? A veces elegimos algo sin saber por qué.\" Mientras hablas, toca la pantalla del teléfono dentro de tu bolsillo. Por ejemplo, si dijo 7, toca 7 veces. Cada toque da una vibración suave. Tras una pausa de aproximadamente un segundo, la foto se guarda en tu galería y el teléfono da una vibración de éxito. Una vibración de error distinta significa que no se guardó, por ejemplo porque no hay foto para ese número. Si tocas más de 10 veces, la cuenta empieza de nuevo."
-          }
-        }
-      }
-    },
-    "instruction.magicGallery.step3.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Talk and tap"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habla y toca"
-          }
-        }
-      }
-    },
     "instruction.magicGallery.step4.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The spectator says a number. Remember it. Say: \"Do you believe in intuition? Sometimes we pick something without knowing why.\""
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La persona dice un número. Recuérdalo. Di: \"¿Crees en la intuición? A veces elegimos algo sin saber por qué.\""
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step4.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the number"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuerda el número"
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step5.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While you talk, tap the screen of the phone in your pocket. For example, if they said 7, tap 7 times. Each tap gives a light vibration. If you tap more than 10 times, the count starts over."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mientras hablas, toca la pantalla del teléfono dentro de tu bolsillo. Por ejemplo, si dijo 7, toca 7 veces. Cada toque da una vibración suave. Si tocas más de 10 veces, la cuenta empieza de nuevo."
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step5.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap in your pocket"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca en tu bolsillo"
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step6.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After a pause of about a second, the photo saves to your gallery and the phone gives a success vibration. A different, error vibration means it did not save, for example because there is no photo for that number."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tras una pausa de aproximadamente un segundo, la foto se guarda en tu galería y el teléfono da una vibración de éxito. Una vibración de error distinta significa que no se guardó, por ejemplo porque no hay foto para ese número."
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step6.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait for the vibration"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espera la vibración"
+          }
+        }
+      }
+    },
+    "instruction.magicGallery.step7.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2957,7 +3059,7 @@
         }
       }
     },
-    "instruction.magicGallery.step4.title" : {
+    "instruction.magicGallery.step7.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2974,7 +3076,7 @@
         }
       }
     },
-    "instruction.magicGallery.step5.description" : {
+    "instruction.magicGallery.step8.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2991,7 +3093,7 @@
         }
       }
     },
-    "instruction.magicGallery.step5.title" : {
+    "instruction.magicGallery.step8.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
