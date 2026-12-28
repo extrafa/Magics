@@ -27,7 +27,7 @@ extension Instruction {
             InstructionStep(
                 title: String(localized: key("step3.title")),
                 description: String(localized: key("step3.description")),
-                phase: .demonstration
+                phase: .preparation
             ),
             InstructionStep(
                 title: String(localized: key("step4.title")),
@@ -42,6 +42,21 @@ extension Instruction {
             InstructionStep(
                 title: String(localized: key("step6.title")),
                 description: String(localized: key("step6.description")),
+                phase: .demonstration
+            ),
+            InstructionStep(
+                title: String(localized: key("step7.title")),
+                description: String(localized: key("step7.description")),
+                phase: .demonstration
+            ),
+            InstructionStep(
+                title: String(localized: key("step8.title")),
+                description: String(localized: key("step8.description")),
+                phase: .demonstration
+            ),
+            InstructionStep(
+                title: String(localized: key("step9.title")),
+                description: String(localized: key("step9.description")),
                 phase: .demonstration
             ),
         ]
