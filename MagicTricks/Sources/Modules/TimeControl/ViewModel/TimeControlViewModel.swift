@@ -78,6 +78,10 @@ final class TimeControlViewModel: ObservableObject {
 
     func reset() {
         guard !isRunning else { return }
+        // A signal still waiting for Face Down must not fire later for a time that is no longer shown.
+        if isWaitingForTrigger {
+            cancelTransmission()
+        }
         displayedHundredths = 0
         accumulatedElapsed = 0
         startDate = nil
