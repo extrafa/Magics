@@ -35,4 +35,10 @@ enum AppBuildEnvironment {
         "Release"
         #endif
     }()
+
+    static func versionAndBuild(from info: [String: Any]? = Bundle.main.infoDictionary) -> String {
+        let version = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(version) (\(build))"
+    }
 }

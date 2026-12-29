@@ -29,6 +29,7 @@ struct SettingsActionRow: View {
 
     let icon: String
     let title: String
+    var value: String? = nil
     var tint: Color? = nil
     var isBold = false
     var showsChevron = false
@@ -46,6 +47,12 @@ struct SettingsActionRow: View {
                 .multilineTextAlignment(.leading)
 
             Spacer()
+
+            if let value {
+                Text(value)
+                    .font(.system(.body, design: .rounded))
+                    .foregroundStyle(Color.textSecondary)
+            }
 
             if showsChevron {
                 Image(systemName: "chevron.right")

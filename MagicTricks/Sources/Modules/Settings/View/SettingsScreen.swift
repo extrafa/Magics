@@ -73,10 +73,7 @@ private extension SettingsScreen {
 
     // Which build this is and what the store says, so a call can start with "this is the build I mean".
     var buildInfo: String {
-        let info = Bundle.main.infoDictionary
-        let version = info?["CFBundleShortVersionString"] as? String ?? "?"
-        let build = info?["CFBundleVersion"] as? String ?? "?"
-        return "\(version) (\(build)) · \(AppBuildEnvironment.configurationName)"
+        "\(AppBuildEnvironment.versionAndBuild()) · \(AppBuildEnvironment.configurationName)"
     }
 
     var testFlightSection: some View {
@@ -273,6 +270,15 @@ private extension SettingsScreen {
                 SettingsDivider()
 
                 restoreButton
+
+                SettingsDivider()
+
+                SettingsActionRow(
+                    icon: "info.circle",
+                    title: String(localized: "settings.version"),
+                    value: AppBuildEnvironment.versionAndBuild()
+                )
+                .accessibilityElement(children: .combine)
             }
             .padding(.horizontal, 18)
             .cardSurface(cornerRadius: 20)
