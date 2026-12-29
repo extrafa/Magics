@@ -3065,18 +3065,52 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open \"Phantom Draw\" on both phones. On the phone you will give to the spectator, tap \"Give to spectator\". On your phone, tap \"This phone is mine\" and enter the two-digit code shown on the other phone. If iOS asks to allow the local network, allow it. Wait for both phones to connect. A canvas appears on both screens. Do this before the show and keep the phones in the same room."
+            "value" : "Open \"Phantom Draw\" on both phones. On the phone you will give to the spectator, tap \"Give to spectator\". On your phone, tap \"This phone is mine\" and enter the two-digit code shown on the other phone."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre \"Dibujo Fantasma\" en los dos teléfonos. En el teléfono que le darás a la persona, toca \"Dar al espectador\". En tu teléfono, toca \"Este teléfono es mío\" e introduce el código de dos cifras que aparece en el otro teléfono. Si iOS pide permiso para la red local, permítelo. Espera a que ambos teléfonos se conecten. Aparecerá un lienzo en ambas pantallas. Hazlo antes de la función y mantén los teléfonos en la misma habitación."
+            "value" : "Abre \"Dibujo Fantasma\" en los dos teléfonos. En el teléfono que le darás a la persona, toca \"Dar al espectador\". En tu teléfono, toca \"Este teléfono es mío\" e introduce el código de dos cifras que aparece en el otro teléfono."
           }
         }
       }
     },
     "instruction.phantomDraw.step1.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose the roles"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige los roles"
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step2.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If iOS asks to allow the local network, allow it. Wait for both phones to connect. A canvas appears on both screens. Do this before the show and keep the phones in the same room."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si iOS pide permiso para la red local, permítelo. Espera a que ambos teléfonos se conecten. Aparecerá un lienzo en ambas pantallas. Hazlo antes de la función y mantén los teléfonos en la misma habitación."
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step2.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3093,7 +3127,7 @@
         }
       }
     },
-    "instruction.phantomDraw.step2.description" : {
+    "instruction.phantomDraw.step3.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3110,7 +3144,7 @@
         }
       }
     },
-    "instruction.phantomDraw.step2.title" : {
+    "instruction.phantomDraw.step3.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3127,7 +3161,7 @@
         }
       }
     },
-    "instruction.phantomDraw.step3.description" : {
+    "instruction.phantomDraw.step4.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3144,7 +3178,7 @@
         }
       }
     },
-    "instruction.phantomDraw.step3.title" : {
+    "instruction.phantomDraw.step4.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3161,24 +3195,58 @@
         }
       }
     },
-    "instruction.phantomDraw.step4.description" : {
+    "instruction.phantomDraw.step5.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While they draw, secretly check your phone: you see their number on the screen. When they finish, say: \"Your reflexes will help me understand what number you drew.\" Ask them to give you their hand, take it and look them in the eyes. Say each number from 0 to 9. Stop on the number they drew and say: \"That is the number you drew.\""
+            "value" : "While they draw, secretly check your phone: you see their number on the screen. When they finish, say: \"Your reflexes will help me understand what number you drew.\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mientras dibuja, mira tu teléfono en secreto: verás su número en la pantalla. Cuando termine, di: \"Tus reflejos me ayudarán a entender qué número dibujaste.\" Pídele que te dé la mano, tómala y mírale a los ojos. Di cada número del 0 al 9. Detente en el número que dibujó y di: \"Ese es el número que dibujaste.\""
+            "value" : "Mientras dibuja, mira tu teléfono en secreto: verás su número en la pantalla. Cuando termine, di: \"Tus reflejos me ayudarán a entender qué número dibujaste.\""
           }
         }
       }
     },
-    "instruction.phantomDraw.step4.title" : {
+    "instruction.phantomDraw.step5.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your phone"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mira tu teléfono"
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step6.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask them to give you their hand, take it and look them in the eyes. Say each number from 0 to 9. Stop on the number they drew and say: \"That is the number you drew.\""
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pídele que te dé la mano, tómala y mírale a los ojos. Di cada número del 0 al 9. Detente en el número que dibujó y di: \"Ese es el número que dibujaste.\""
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step6.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3195,24 +3263,24 @@
         }
       }
     },
-    "instruction.phantomDraw.step5.description" : {
+    "instruction.phantomDraw.step7.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "If they drew a two-digit number like 15 or 23, don't worry. Use this method instead. Say: \"First I will guess the range.\" Then name the ten that holds their number: for 15 say \"It was between 10 and 20\", for 23 say \"between 20 and 30\". Say each number in that range. Stop on the number they drew and say: \"That is the number you drew.\""
+            "value" : "If they drew a two-digit number like 15 or 23, don't worry. Use this method instead. Say: \"First I will guess the range.\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si dibujó un número de dos dígitos, como 15 o 23, no te preocupes. Usa este otro método. Di: \"Primero adivinaré el rango.\" Luego nombra la decena de su número: para 15 di \"Estaba entre 10 y 20\", para 23 di \"entre 20 y 30\". Di cada número de ese rango. Detente en el número que dibujó y di: \"Ese es el número que dibujaste.\""
+            "value" : "Si dibujó un número de dos dígitos, como 15 o 23, no te preocupes. Usa este otro método. Di: \"Primero adivinaré el rango.\""
           }
         }
       }
     },
-    "instruction.phantomDraw.step5.title" : {
+    "instruction.phantomDraw.step7.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3229,7 +3297,41 @@
         }
       }
     },
-    "instruction.phantomDraw.step6.description" : {
+    "instruction.phantomDraw.step8.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Then name the ten that holds their number: for 15 say \"It was between 10 and 20\", for 23 say \"between 20 and 30\". Say each number in that range. Stop on the number they drew and say: \"That is the number you drew.\""
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luego nombra la decena de su número: para 15 di \"Estaba entre 10 y 20\", para 23 di \"entre 20 y 30\". Di cada número de ese rango. Detente en el número que dibujó y di: \"Ese es el número que dibujaste.\""
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step8.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name the range"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombra el rango"
+          }
+        }
+      }
+    },
+    "instruction.phantomDraw.step9.description" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3246,7 +3348,7 @@
         }
       }
     },
-    "instruction.phantomDraw.step6.title" : {
+    "instruction.phantomDraw.step9.title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {

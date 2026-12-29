@@ -56,4 +56,28 @@ final class InstructionModelsTests: XCTestCase {
     func test_theConfiguredAppStoreLink_isTheOneOfTheAppRecord() {
         XCTAssertEqual(AppConfig.appStoreURL?.absoluteString, "https://apps.apple.com/app/id6782334680")
     }
+
+    func test_phantomDrawSteps_haveShortTextsAndUniqueTitlesInEveryLanguage() throws {
+        let maxDescriptionLength = 300
+        let stepCount = Instruction.phantomDraw.steps.count
+        let numbers = 1..<(stepCount + 1)
+
+        for language in ["en", "es"] {
+            let path = try XCTUnwrap(Bundle(for: SettingsStore.self).path(forResource: language, ofType: "lproj"))
+            let bundle = try XCTUnwrap(Bundle(path: path))
+            func text(_ number: Int, _ field: String) -> String {
+                bundle.localizedString(forKey: "instruction.phantomDraw.step\(number).\(field)", value: "MISSING", table: nil)
+            }
+
+            let titles = numbers.map { text($0, "title") }
+            for number in numbers {
+                XCTAssertNotEqual(titles[number - 1], "MISSING", "\(language): step \(number) has no title")
+                let description = text(number, "description")
+                XCTAssertNotEqual(description, "MISSING", "\(language): step \(number) has no description")
+                XCTAssertLessThanOrEqual(description.count, maxDescriptionLength, "\(language): step \(number) is too long to read at once")
+            }
+            XCTAssertEqual(Set(titles).count, titles.count, "\(language): two steps share a title, which is their id")
+            XCTAssertEqual(text(stepCount + 1, "title"), "MISSING", "\(language): the catalog has a step the instruction does not show")
+        }
+    }
 }
