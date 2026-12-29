@@ -289,5 +289,26 @@ final class InfoSheetTextsTests: XCTestCase {
             XCTAssertTrue(text.contains("%lld"), "the \(language) text lost the seconds")
         }
     }
+
+    func test_theSettingsVersionLabel_existsInBothLanguages() throws {
+        let english = try bundle("en").localizedString(forKey: "settings.version", value: "MISSING", table: nil)
+        let spanish = try bundle("es").localizedString(forKey: "settings.version", value: "MISSING", table: nil)
+
+        XCTAssertEqual(english, "Version")
+        XCTAssertEqual(spanish, "Versión")
+    }
+}
+
+final class AppBuildEnvironmentTests: XCTestCase {
+
+    func test_versionAndBuild_putsTheBuildNumberInParentheses() {
+        let info: [String: Any] = ["CFBundleShortVersionString": "1.1.8", "CFBundleVersion": "4"]
+
+        XCTAssertEqual(AppBuildEnvironment.versionAndBuild(from: info), "1.1.8 (4)")
+    }
+
+    func test_versionAndBuild_withoutTheNumbers_showsQuestionMarks() {
+        XCTAssertEqual(AppBuildEnvironment.versionAndBuild(from: nil), "? (?)")
+    }
 }
 
