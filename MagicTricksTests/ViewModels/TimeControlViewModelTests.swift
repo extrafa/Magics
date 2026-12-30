@@ -148,6 +148,31 @@ final class TimeControlViewModelTests: XCTestCase {
         XCTAssertTrue(viewModel.isRunning)
     }
 
+    func test_reset_whileWaitingForFaceDown_cancelsThePendingSignalAndClearsTheTime() async {
+        let (viewModel, transmitter) = await makeViewModelTransmitting()
+        let cancelsBefore = transmitter.cancelCount
+        transmitter.emit(.waitingForStartTrigger)
+
+        XCTAssertTrue(viewModel.canReset)
+        viewModel.reset()
+
+        XCTAssertEqual(transmitter.cancelCount, cancelsBefore + 1)
+        XCTAssertFalse(viewModel.isTransmitting)
+        XCTAssertEqual(viewModel.formattedTime, "00:00.00")
+    }
+
+    func test_reset_whileSignalIsPlaying_clearsTheTimeButKeepsTheSignal() async {
+        let (viewModel, transmitter) = await makeViewModelTransmitting()
+        let cancelsBefore = transmitter.cancelCount
+        transmitter.emit(.playingSeconds)
+
+        viewModel.reset()
+
+        XCTAssertEqual(transmitter.cancelCount, cancelsBefore)
+        XCTAssertTrue(viewModel.isTransmitting)
+        XCTAssertEqual(viewModel.formattedTime, "00:00.00")
+    }
+
     func test_canUsePrimaryAction_whileWaitingBetweenValues_isFalse() async {
         let (viewModel, transmitter) = await makeViewModelTransmitting()
 
