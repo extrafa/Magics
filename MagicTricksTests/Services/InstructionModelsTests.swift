@@ -9,6 +9,11 @@ import UIKit
 
 final class InstructionModelsTests: XCTestCase {
 
+    private let allInstructions: [Instruction] = [
+        .colorSense, .geoMentalism,
+        .magicGallery, .phantomDraw, .timeControl
+    ]
+
     func test_instructionStep_withSameContent_isEqual() {
         let a = InstructionStep(title: "Step 1", description: "Do the thing", phase: .preparation)
         let b = InstructionStep(title: "Step 1", description: "Do the thing", phase: .preparation)
@@ -24,11 +29,7 @@ final class InstructionModelsTests: XCTestCase {
     }
 
     func test_allInstructionSteps_imageNamesExistInAssetCatalog() {
-        let instructions: [Instruction] = [
-            .colorSense, .geoMentalism,
-            .magicGallery, .phantomDraw, .timeControl
-        ]
-        for instruction in instructions {
+        for instruction in allInstructions {
             for step in instruction.steps {
                 guard let imageName = step.imageName else { continue }
                 XCTAssertNotNil(
@@ -36,6 +37,19 @@ final class InstructionModelsTests: XCTestCase {
                     "\(instruction.trickType) step \"\(step.title)\" references missing asset \"\(imageName)\""
                 )
             }
+        }
+    }
+
+    func test_everyInstructionStep_hasItsOwnText_andTheTitlesAreUnique() {
+        for instruction in allInstructions {
+            for step in instruction.steps {
+                for text in [step.title, step.description] {
+                    XCTAssertFalse(text.isEmpty, "\(instruction.trickType): a step has an empty text")
+                    XCTAssertFalse(text.hasPrefix("instruction."), "\(instruction.trickType): \"\(text)\" is a missing string key")
+                }
+            }
+            let titles = instruction.steps.map(\.title)
+            XCTAssertEqual(Set(titles).count, titles.count, "\(instruction.trickType): two steps share a title, which is their id")
         }
     }
 
