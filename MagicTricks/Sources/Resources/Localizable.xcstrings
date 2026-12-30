@@ -3883,13 +3883,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Photos access is off. Turn it on in Settings to save this photo."
+            "value" : "Photos access is off. Turn it on in Settings to save photos to your gallery."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El acceso a Fotos está desactivado. Actívalo en Ajustes para guardar esta foto."
+            "value" : "El acceso a Fotos está desactivado. Actívalo en Ajustes para guardar fotos en tu galería."
           }
         }
       }
